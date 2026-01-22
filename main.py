@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 app = Flask(__name__)
 
 # Подключение к БД
-DATABASE_URL = os.environ.get('postgresql://serverless_db_6eob_user:jghGXGIog8dDYF3UoKZUxQCDltIecn7W@dpg-d5onu3mr433s73cj8k8g-a/serverless_db_6eob')
+DATABASE_URL = os.environ.get('DATABASE_URL')
 if DATABASE_URL:
     url = urlparse(DATABASE_URL)
     conn = psycopg2.connect(
